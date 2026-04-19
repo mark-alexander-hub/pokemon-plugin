@@ -1,0 +1,38 @@
+<idea-plugin>
+    <id>com.markisidore.pokemonbar</id>
+    <name>Pokémon Progress Bar</name>
+    <vendor email="markalexander388@gmail.com" url="https://github.com/mark-alexander-hub">
+        Mark Isidore
+    </vendor>
+
+    <description><![CDATA[
+        Replaces the default progress bar with an animated random Pokémon from Gen 1 and Gen 2.
+        Charizard flies, Pikachu runs, Squirtle swims, Gengar floats, Snorlax naps.
+        Every progress bar picks a different Pokémon. Gotta load 'em all!
+        <br><br>
+        <em>Pokémon and all related media © Nintendo / Game Freak / The Pokémon Company. This is an unofficial fan plugin; sprites are used for personal enjoyment only.</em>
+    ]]></description>
+
+    <change-notes><![CDATA[
+        <b>1.0.0</b>
+        <ul>
+            <li>Initial release</li>
+            <li>All 251 Pokémon across Gen 1 and Gen 2</li>
+            <li>7 motion types: fly, run, swim, float, hop, slither, idle</li>
+            <li>6 type-based trail effects: sparks, embers, frost, poison, sparkle, water</li>
+            <li>Pokéball catch-flash animation when progress hits 100%</li>
+        </ul>
+    ]]></change-notes>
+
+    <!-- Works in any IntelliJ-based IDE (PhpStorm, IDEA, WebStorm, PyCharm, ...) -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <applicationListeners>
+        <listener
+            class="com.markisidore.pokemonbar.PokemonBarInstaller"
+            topic="com.intellij.ide.AppLifecycleListener"/>
+        <listener
+            class="com.markisidore.pokemonbar.PokemonBarInstaller"
+            topic="com.intellij.ide.ui.LafManagerListener"/>
+    </applicationListeners>
+</idea-plugin>

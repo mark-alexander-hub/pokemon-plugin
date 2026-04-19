@@ -1,0 +1,17 @@
+# Build output
+/build/
+/.gradle/
+/.kotlin/
+/.intellijPlatform/
+
+# IDE
+/.idea/
+*.iml
+*.iws
+*.ipr
+
+# Windows / misc
+bash.exe.stackdump
+*.log
+Thumbs.db
+.DS_Store
